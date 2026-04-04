@@ -1,8 +1,8 @@
 ---
 title: Telco Churn Analysis Dashboard
-emoji: 📊
-colorFrom: red
-colorTo: orange
+emoji: �
+colorFrom: blue
+colorTo: indigo
 sdk: streamlit
 sdk_version: 1.29.0
 app_file: streamlit_app.py
@@ -59,4 +59,4 @@ Based on the Telco Customer Churn dataset from Kaggle, with additional risk scor
 
 ## More Information
 
-Check out the [GitHub repository](https://github.com/YOUR-USERNAME/telco-churn-analysis) for the full analysis notebooks, documentation, and code. I've also included interview prep materials and a detailed project summary if you want to understand the methodology.
+Check out the [GitHub repository](https://github.com/gg-dever/telco-churn-dashboard) for the full analysis notebooks, documentation, and code. I've also included interview prep materials and a detailed project summary if you want to understand the methodology.

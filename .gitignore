@@ -43,6 +43,18 @@ project_guide.md
 risk_seg_results.md
 risk_segmentation_framework.md
 
+# Internal project management docs
+CHECKLIST.md
+GITHUB_SETUP.md
+HUGGINGFACE_DEPLOYMENT.md
+INTERVIEW_PREP.md
+DEPLOY_NOW.md
+DEPLOY_STREAMLIT.md
+STREAMLIT_DEPLOYMENT.md
+DASHBOARD_GUIDE.md
+create_repo.sh
+push_to_github.sh
+
 # Notebook working files
 notebooks/analysis_review.txt
 notebooks/create_simplified_html.py
