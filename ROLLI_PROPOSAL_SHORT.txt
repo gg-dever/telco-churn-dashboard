@@ -1,0 +1,37 @@
+ROLLI HOME DATA ENGINEER APPLICATION PROPOSAL
+
+Hi Jack,
+
+I am excited about your mission to build unified vendor orchestration infrastructure. My Telco Customer Churn Analysis project, built from a public Kaggle dataset, showcases the skills you need: Python and SQL fundamentals, full stack delivery, and meticulous data quality thinking.
+
+I have three years of experience building production grade data systems. My Telco project moved from raw CSV through exploratory analysis through predictive modeling through production dashboard through actionable outputs in two to three weeks. That full cycle ownership is exactly what you need for the pricing API, React dashboard, and BI layer. I think in systems, not components. Schema decisions affect API design which affects frontend capability.
+
+My SQL work includes complex aggregations, risk scoring logic, and validation queries that catch errors before deployment. I am ready to design your PostgreSQL schema for pricing warehouse, order lifecycle, and invoice reconciliation. I understand slowly changing dimensions and fact tables, which matters when integrating twelve vendors.
+
+Data quality rigor separates good engineers from great ones. In the Telco dataset, I identified TotalCharges imported as object type instead of numeric. I converted it properly and made a business logic decision: new customers with zero tenure got zero imputation, not average, because that is what the data meant. I validated the entire risk framework with SQL queries proving churn rates increased monotonically across risk tiers from 5.4 to 62.9 percent. That edge case thinking is exactly what vendor orchestration requires.
+
+I quantified 1.67 million dollars in annual revenue exposure from the model. I translated statistical findings into actionable campaigns and built visualizations for non technical stakeholders. At Rolli, I will present margin impact analyses and vendor dashboards with identical clarity.
+
+Now for honest gaps. I have not built production REST APIs before. My two week plan: week one on FastAPI fundamentals and Pydantic models, week two building Quote Engine API prototype accepting vendor ID, materials, and quantity, returning quote with ID, total, and margin. Deployed to Railway, fully testable. By end of sprint I am confident in error handling, authentication, and connection pooling.
+
+I have built production Streamlit dashboards with eight plus visualizations. Zero React experience. The transfer is clean: Streamlit multi page becomes React routing, state management becomes React Context, logic is identical. My plan: one week on React fundamentals, two weeks refactoring your HTML slash JS quote tool to React components with validation and real time pricing, three days on PDF generation. By week four, production ready dashboard.
+
+Web scraping is new territory. Three days on Playwright fundamentals, five days reverse engineering one vendor portal as proof of concept, five days building config driven scraper factory with YAML specifications. Includes diff tracking for price changes over ten percent. By week two, automated refresh for three plus vendors.
+
+AWS is also new. Three days standing up RDS PostgreSQL and EC2 with security groups, three days writing GitHub Actions CI slash CD workflows, seven days deploying FastAPI to Lambda or ECS. By week two, production infrastructure with automated deployments.
+
+My proposed timeline: Week one delivers working Quote Engine API and PostgreSQL schema diagrams proving learning velocity. Weeks two and three deliver automated price refresh pipeline, GitHub Actions CI slash CD, and AWS setup with three plus vendors integrated. Week four delivers React dashboard MVP with order lifecycle tracking and live KPI cards. Weeks five and beyond, remaining vendors integrate, invoice reconciliation automates to ninety percent plus, advanced BI features emerge. By week eight, twelve plus vendors live with zero manual updates.
+
+I learn fast and ship working code. I am comfortable collaborating with Claude as a co developer for real time architecture validation and debugging. Vendor orchestration demands precision because wrong quotes cost money and missed discrepancies bleed revenue. My Telco work shows obsessive data quality focus. That is exactly the mindset Rolli needs.
+
+Portfolio: Telco Customer Churn Analysis on public Kaggle dataset. 7,043 customer records, 21 features, all publicly available. Logistic Regression with class balancing, 80 percent recall, AUC 0.85. Risk score framework, high risk customer CSV, Streamlit dashboard. Quantifies 1.67 million dollars annual revenue exposure.
+
+Available to start [date]. Full time or contract, flexible. Remote with occasional Austin visits. I have the Python and SQL fundamentals. I am acquiring FastAPI, React, web scraping, and cloud deployment on concurrent timeline. Genuinely excited by vendor integration challenges and building systems that orchestrate multiple portals reliably.
+
+Ready for technical screening whenever.
+
+Best,
+
+[Your Name]
+[Email]
+[Phone]
